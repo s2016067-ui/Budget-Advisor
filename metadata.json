@@ -1,0 +1,6 @@
+{
+  "name": "Budget Advisor",
+  "description": "A high-fidelity daily budget tracking and expert advisory application featuring dynamic calculations, interactive keypad, visual spending progress, and intelligent alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
